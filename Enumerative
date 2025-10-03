@@ -1,0 +1,11 @@
+
+var pageNames = [
+    "Home",
+    "About us",
+    "Our products",
+    "Contact"
+];
+
+for (var p in pageNames){
+    console.log(p, pageNames[p]);   
+}
